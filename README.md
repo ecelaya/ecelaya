@@ -15,7 +15,7 @@ Load a CSV, explore it, then train and compare supervised models, with cross-val
 `React` `TypeScript` `FastAPI` `scikit-learn`
 
 **[Housing prices in Madrid](https://github.com/ecelaya/TFG-Eloy-Celaya-Lopez)** · [Live demo](https://tfg-eloy-celaya.streamlit.app/) (may need waking up)
-My bachelor's thesis. I compared five models to predict sale prices across the Community of Madrid and deployed the best one, XGBoost (cross-validated R² of 0.95).
+My bachelor's thesis. I compared five models to predict the asking price of homes in the city of Madrid and deployed the best one, XGBoost (cross-validated R² of 0.95).
 `Python` `XGBoost` `scikit-learn` `Streamlit`
 
 **Mastery21** · [Visit the site](https://mastery21.com)
